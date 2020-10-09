@@ -23,7 +23,7 @@ Welcome to the FIXM-Core-4.2.0-testing wiki!
 | Justification | Have a simple and consistent approach for flagging FIXM example to be followed.         |
 
 
-| Requirement   | A code block illustrating a good practice shall be preceded by the following syntax<br>TODO |
+| Requirement   | A code block illustrating a bad / incorrect practice shall be preceded by the following syntax<br>TODO |
 |:--------------|:----------------------------------------------------------------------------------------|
 | Example       | TODO                                                                                    |
 | Justification | Have a simple and consistent approach for flagging FIXM example NOT to be followed.     |
